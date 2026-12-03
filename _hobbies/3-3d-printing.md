@@ -36,8 +36,12 @@ originals:
 - src: /images/3dprint/moon-box.jpg
   alt: Crescent moon jewelry box
   crop: center 85%
-# Screenshot of the AI-assisted modeling process; leave empty to hide it.
-ai_screenshot:
+# Screenshots of the modeling / slicing process, shown below the original designs.
+screenshots:
+- src: /images/3dprint/blender-ring-tray.jpg
+  alt: Ring tray model in Blender
+- src: /images/3dprint/bambu-studio-plate.jpg
+  alt: Coasters and keychains laid out in Bambu Studio
 ---
 <style>
     /* Kept inline so photos never render at full size, even with a stale cached stylesheet */
@@ -66,11 +70,11 @@ ai_screenshot:
         </a>
     </div>
     {% endfor %}
-    {% if page.ai_screenshot %}
-    <div class="col-12 col-lg-6 mb-3">
-        <a href="{{ page.ai_screenshot | relative_url }}" target="_blank">
-            <img src="{{ page.ai_screenshot | relative_url }}" class="rounded w-100" alt="Modeling a design with AI tools" loading="lazy" style="aspect-ratio: auto;">
+    {% for shot in page.screenshots %}
+    <div class="col-6 mb-3">
+        <a href="{{ shot.src | relative_url }}" target="_blank">
+            <img src="{{ shot.src | relative_url }}" class="rounded" alt="{{ shot.alt }}" loading="lazy" style="aspect-ratio: 4 / 3;">
         </a>
     </div>
-    {% endif %}
+    {% endfor %}
 </div>
