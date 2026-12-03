@@ -40,11 +40,7 @@ ai_screenshot:
     {% endfor %}
 </div>
 
-<h6 class="mt-3 mb-2">My own designs</h6>
-<p>
-    I&rsquo;ve also started designing my own models, using AI tools to help with the 3D modeling.
-    These two are my favorites so far.
-</p>
+<h6 class="mt-3 mb-3">My own designs</h6>
 <div class="row print-gallery">
     {% for photo in page.originals %}
     <div class="col-6 mb-3">
