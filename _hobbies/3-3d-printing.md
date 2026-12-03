@@ -18,10 +18,10 @@ photos:
   src: /images/3dprint/apple-phone-tv.jpg
   alt: Apple-shaped phone stand
 - thumb: /images/3dprint/thumbs/bills-coaster.jpg
-  src: /images/3dprint/bills-coaster-chain.jpg
+  src: /images/3dprint/bills-coaster.jpg
   alt: Buffalo Bills coaster
 - thumb: /images/3dprint/thumbs/bills-chain.jpg
-  src: /images/3dprint/bills-coaster-chain.jpg
+  src: /images/3dprint/bills-chain.jpg
   alt: Buffalo Bills chain
 - thumb: /images/3dprint/thumbs/hello-kitty-tray.jpg
   src: /images/3dprint/hello-kitty-tray.jpg
@@ -36,12 +36,12 @@ originals:
 - src: /images/3dprint/moon-box.jpg
   alt: Crescent moon jewelry box
   crop: center 85%
-# Screenshots of the modeling / slicing process, shown below the original designs.
+# Blender screenshots of the original designs, shown after the photos.
 screenshots:
 - src: /images/3dprint/blender-ring-tray.jpg
   alt: Ring tray model in Blender
-- src: /images/3dprint/bambu-studio-plate.jpg
-  alt: Coasters and keychains laid out in Bambu Studio
+- src: /images/3dprint/blender-moon-box.jpg
+  alt: Crescent moon jewelry box model in Blender
 ---
 <style>
     /* Kept inline so photos never render at full size, even with a stale cached stylesheet */
@@ -64,16 +64,16 @@ screenshots:
 <h6 class="mt-3 mb-3">My own designs</h6>
 <div class="row print-gallery">
     {% for photo in page.originals %}
-    <div class="col-6 mb-3">
+    <div class="col-6 col-md-3 mb-3">
         <a href="{{ photo.src | relative_url }}" target="_blank">
             <img src="{{ photo.src | relative_url }}" class="rounded" alt="{{ photo.alt }}" loading="lazy"{% if photo.crop %} style="object-position: {{ photo.crop }};"{% endif %}>
         </a>
     </div>
     {% endfor %}
     {% for shot in page.screenshots %}
-    <div class="col-6 mb-3">
+    <div class="col-6 col-md-3 mb-3">
         <a href="{{ shot.src | relative_url }}" target="_blank">
-            <img src="{{ shot.src | relative_url }}" class="rounded" alt="{{ shot.alt }}" loading="lazy" style="aspect-ratio: 4 / 3;">
+            <img src="{{ shot.src | relative_url }}" class="rounded" alt="{{ shot.alt }}" loading="lazy">
         </a>
     </div>
     {% endfor %}
