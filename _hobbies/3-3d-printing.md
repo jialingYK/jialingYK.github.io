@@ -63,8 +63,8 @@ designs:
 
 <h6 class="mt-3 mb-3">My own designs</h6>
 {% for design in page.designs %}
-<div class="row print-gallery">
-    <div class="col-6 col-md-5 mb-3">
+<div class="row print-gallery align-items-center">
+    <div class="col-6 col-md-6 mb-3">
         <a href="{{ design.photo | relative_url }}" target="_blank">
             <img src="{{ design.photo | relative_url }}" class="rounded" alt="{{ design.photo_alt }}" loading="lazy"{% if design.photo_crop %} style="object-position: {{ design.photo_crop }};"{% endif %}>
         </a>
