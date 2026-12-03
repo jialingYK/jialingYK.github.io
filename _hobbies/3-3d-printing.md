@@ -29,13 +29,13 @@ photos:
 - thumb: /images/3dprint/thumbs/printing-in-progress.jpg
   src: /images/3dprint/printing-in-progress.jpg
   alt: A print in progress
+# Original designs are shown larger, from the full photo; `crop` picks which part the square keeps.
 originals:
-- thumb: /images/3dprint/thumbs/ring-tray.jpg
-  src: /images/3dprint/ring-tray.jpg
+- src: /images/3dprint/ring-tray.jpg
   alt: Plaid ring tray
-- thumb: /images/3dprint/thumbs/moon-box.jpg
-  src: /images/3dprint/moon-box.jpg
+- src: /images/3dprint/moon-box.jpg
   alt: Crescent moon jewelry box
+  crop: center 85%
 # Screenshot of the AI-assisted modeling process; leave empty to hide it.
 ai_screenshot:
 ---
@@ -60,9 +60,9 @@ ai_screenshot:
 <h6 class="mt-3 mb-3">My own designs</h6>
 <div class="row print-gallery">
     {% for photo in page.originals %}
-    <div class="col-6 col-md-4 col-lg-3 mb-3">
+    <div class="col-6 mb-3">
         <a href="{{ photo.src | relative_url }}" target="_blank">
-            <img src="{{ photo.thumb | relative_url }}" class="rounded" alt="{{ photo.alt }}" loading="lazy">
+            <img src="{{ photo.src | relative_url }}" class="rounded" alt="{{ photo.alt }}" loading="lazy"{% if photo.crop %} style="object-position: {{ photo.crop }};"{% endif %}>
         </a>
     </div>
     {% endfor %}
