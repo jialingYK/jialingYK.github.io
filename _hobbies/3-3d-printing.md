@@ -26,6 +26,10 @@ originals:
 # Screenshot of the AI-assisted modeling process; leave empty to hide it.
 ai_screenshot:
 ---
+<style>
+    /* Kept inline so photos never render at full size, even with a stale cached stylesheet */
+    .print-gallery img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+</style>
 <p>
     Lately I&rsquo;ve gotten into 3D printing. Most of what I print are small things for everyday use,
     like organizers, trays, and the occasional gift.
