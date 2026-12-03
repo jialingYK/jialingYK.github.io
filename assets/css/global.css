@@ -288,3 +288,37 @@ h5 > .fas, h5 > .fab, h6 > .fas, h1 > .fas, h2 > .fas {
 .print-gallery a:hover img {
     transform: scale(1.03);
 }
+
+/* Collapsible image sections on the Beyond Research page */
+.media-toggle {
+    margin-top: 0.75rem;
+}
+
+.media-toggle > summary {
+    display: inline-block;
+    cursor: pointer;
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+    list-style: none;
+    margin-bottom: 0.75rem;
+}
+
+.media-toggle > summary::-webkit-details-marker {
+    display: none;
+}
+
+.media-toggle > summary::before {
+    content: "\25B8";
+    display: inline-block;
+    margin-right: 0.4rem;
+    transition: transform 0.15s ease;
+}
+
+.media-toggle[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+.media-toggle > summary:hover {
+    color: var(--accent-dark);
+}

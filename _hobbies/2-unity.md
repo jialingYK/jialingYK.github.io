@@ -2,6 +2,10 @@
 title: "Side Project: A Music-Inspired World in Unity"
 show: true
 order: 2
+# Screenshots shown inside the "Show screenshots" toggle. Use a new filename when replacing an image.
+screenshots:
+- src: /images/unity/seaside-overview.jpg
+  alt: Overview of the seaside scene in the Unity editor
 ---
 <p>
     I am currently exploring <a href="https://unity.com/" target="_blank">Unity</a> through a small side project:
@@ -12,15 +16,15 @@ order: 2
     where AI, music, games, and VR meet.
 </p>
 
-<!-- To add figures, put images/GIFs in /images/hobbies/ and uncomment:
-<div class="row mt-3">
-    <figure class="col-md-6 figure">
-        <img src="{{ '/images/hobbies/seaside.jpg' | relative_url }}" class="figure-img img-fluid rounded" alt="Seaside scene">
-        <figcaption class="figure-caption">Seaside scene, work in progress.</figcaption>
-    </figure>
-    <figure class="col-md-6 figure">
-        <img src="{{ '/images/hobbies/club.jpg' | relative_url }}" class="figure-img img-fluid rounded" alt="Underground music venue">
-        <figcaption class="figure-caption">Underground music venue with dynamic lighting.</figcaption>
-    </figure>
-</div>
--->
+<details class="media-toggle">
+    <summary>Show screenshots</summary>
+    <div class="row">
+        {% for shot in page.screenshots %}
+        <div class="col-12 mb-3">
+            <a href="{{ shot.src | relative_url }}" target="_blank">
+                <img src="{{ shot.src | relative_url }}" class="img-fluid rounded w-100" alt="{{ shot.alt }}" loading="lazy">
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+</details>
