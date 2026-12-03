@@ -47,10 +47,12 @@ designs:
     /* Kept inline so photos never render at full size, even with a stale cached stylesheet */
     .print-gallery img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 </style>
-<p>
+<p class="mb-0">
     Lately I&rsquo;ve gotten into 3D printing. Most of what I print are small things for everyday use,
     like organizers, trays, and the occasional gift.
 </p>
+<details class="media-toggle">
+<summary>Show photos</summary>
 <div class="row print-gallery">
     {% for photo in page.photos %}
     <div class="col-6 col-md-4 col-lg-3 mb-3">
@@ -76,3 +78,4 @@ designs:
     </div>
 </div>
 {% endfor %}
+</details>
