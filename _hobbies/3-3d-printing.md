@@ -17,10 +17,10 @@ photos:
 - thumb: /images/3dprint/thumbs/apple-phone-tv.jpg
   src: /images/3dprint/apple-phone-tv.jpg
   alt: Apple-shaped phone stand
-- thumb: /images/3dprint/thumbs/bills-coaster.jpg
+- thumb: /images/3dprint/thumbs/bills-coaster-2.jpg
   src: /images/3dprint/bills-coaster.jpg
   alt: Buffalo Bills coaster
-- thumb: /images/3dprint/thumbs/bills-chain.jpg
+- thumb: /images/3dprint/thumbs/bills-chain-2.jpg
   src: /images/3dprint/bills-chain.jpg
   alt: Buffalo Bills chain
 - thumb: /images/3dprint/thumbs/hello-kitty-tray.jpg
@@ -29,19 +29,19 @@ photos:
 - thumb: /images/3dprint/thumbs/printing-in-progress.jpg
   src: /images/3dprint/printing-in-progress.jpg
   alt: A print in progress
-# Original designs are shown larger, from the full photo; `crop` picks which part the square keeps.
-originals:
-- src: /images/3dprint/ring-tray.jpg
-  alt: Plaid ring tray
-- src: /images/3dprint/moon-box.jpg
-  alt: Crescent moon jewelry box
-  crop: center 85%
-# Blender screenshots of the original designs, shown after the photos.
-screenshots:
-- src: /images/3dprint/blender-ring-tray.jpg
-  alt: Ring tray model in Blender
-- src: /images/3dprint/blender-moon-box.jpg
-  alt: Crescent moon jewelry box model in Blender
+# Original designs: each row pairs the printed photo with its Blender model.
+# `crop` picks which part of the photo the square keeps.
+# Tip: when replacing an image, use a new filename so browsers don't show a cached old copy.
+designs:
+- photo: /images/3dprint/ring-tray.jpg
+  photo_alt: Plaid ring tray
+  model: /images/3dprint/blender-ring-tray.jpg
+  model_alt: Ring tray model in Blender
+- photo: /images/3dprint/moon-box.jpg
+  photo_alt: Crescent moon jewelry box
+  photo_crop: center 85%
+  model: /images/3dprint/blender-moon-box.jpg
+  model_alt: Crescent moon jewelry box model in Blender
 ---
 <style>
     /* Kept inline so photos never render at full size, even with a stale cached stylesheet */
@@ -62,19 +62,17 @@ screenshots:
 </div>
 
 <h6 class="mt-3 mb-3">My own designs</h6>
+{% for design in page.designs %}
 <div class="row print-gallery">
-    {% for photo in page.originals %}
-    <div class="col-6 col-md-3 mb-3">
-        <a href="{{ photo.src | relative_url }}" target="_blank">
-            <img src="{{ photo.src | relative_url }}" class="rounded" alt="{{ photo.alt }}" loading="lazy"{% if photo.crop %} style="object-position: {{ photo.crop }};"{% endif %}>
+    <div class="col-6 col-md-5 mb-3">
+        <a href="{{ design.photo | relative_url }}" target="_blank">
+            <img src="{{ design.photo | relative_url }}" class="rounded" alt="{{ design.photo_alt }}" loading="lazy"{% if design.photo_crop %} style="object-position: {{ design.photo_crop }};"{% endif %}>
         </a>
     </div>
-    {% endfor %}
-    {% for shot in page.screenshots %}
-    <div class="col-6 col-md-3 mb-3">
-        <a href="{{ shot.src | relative_url }}" target="_blank">
-            <img src="{{ shot.src | relative_url }}" class="rounded" alt="{{ shot.alt }}" loading="lazy">
+    <div class="col-6 col-md-5 mb-3">
+        <a href="{{ design.model | relative_url }}" target="_blank">
+            <img src="{{ design.model | relative_url }}" class="rounded" alt="{{ design.model_alt }}" loading="lazy">
         </a>
     </div>
-    {% endfor %}
 </div>
+{% endfor %}
