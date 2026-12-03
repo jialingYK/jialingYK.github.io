@@ -278,13 +278,13 @@ h5 > .fas, h5 > .fab, h6 > .fas, h1 > .fas, h2 > .fas {
     max-width: 480px;
 }
 
-.print-gallery .figure-img {
+.print-gallery img {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     transition: transform 0.2s ease;
 }
 
-.print-gallery a:hover .figure-img {
+.print-gallery a:hover img {
     transform: scale(1.03);
 }
