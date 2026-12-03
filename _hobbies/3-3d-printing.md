@@ -18,10 +18,10 @@ photos:
   src: /images/3dprint/apple-phone-tv.jpg
   alt: Apple-shaped phone stand
 - thumb: /images/3dprint/thumbs/bills-coaster.jpg
-  src: /images/3dprint/bills-coaster-chain.jpg
+  src: /images/3dprint/bills-coaster.jpg
   alt: Buffalo Bills coaster
 - thumb: /images/3dprint/thumbs/bills-chain.jpg
-  src: /images/3dprint/bills-coaster-chain.jpg
+  src: /images/3dprint/bills-chain.jpg
   alt: Buffalo Bills chain
 - thumb: /images/3dprint/thumbs/hello-kitty-tray.jpg
   src: /images/3dprint/hello-kitty-tray.jpg
