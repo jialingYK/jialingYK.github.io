@@ -2,9 +2,9 @@
 title: "Side Project: A Music-Inspired World in Unity"
 show: true
 order: 2
-# Screenshots shown inside the "Show screenshots" toggle. Use a new filename when replacing an image.
+# Images shown inside the "Show the scene" toggle. Use a new filename when replacing an image.
 screenshots:
-- src: /images/unity/seaside-overview.jpg
+- src: /images/unity/seaside-festival.jpg
   alt: Overview of the seaside scene in the Unity editor
 ---
 <p>
@@ -17,7 +17,7 @@ screenshots:
 </p>
 
 <details class="media-toggle">
-    <summary>Show screenshots</summary>
+    <summary>Show the scene</summary>
     <div class="row">
         {% for shot in page.screenshots %}
         <div class="col-12 mb-3">
