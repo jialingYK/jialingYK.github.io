@@ -29,9 +29,6 @@ photos:
 - thumb: /images/3dprint/thumbs/hello-kitty-tray.jpg
   src: /images/3dprint/hello-kitty-tray.jpg
   alt: Hello Kitty trinket tray
-- thumb: /images/3dprint/thumbs/printing-in-progress.jpg
-  src: /images/3dprint/printing-in-progress.jpg
-  alt: A print in progress
 # Original designs: each row pairs the printed photo with its Blender model.
 # `crop` picks which part of the photo the square keeps.
 # Tip: when replacing an image, use a new filename so browsers don't show a cached old copy.
