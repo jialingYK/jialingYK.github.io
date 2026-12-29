@@ -1,7 +1,7 @@
 ---
 title: 3D Printing
 show: true
-order: 3
+order: 5
 # `thumb` is a square crop (images/3dprint/thumbs/) framed on the object;
 # `src` is the full photo that opens on click. `alt` is only read by screen readers.
 photos:

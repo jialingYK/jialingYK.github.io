@@ -322,3 +322,33 @@ h5 > .fas, h5 > .fab, h6 > .fas, h1 > .fas, h2 > .fas {
 .media-toggle > summary:hover {
     color: var(--accent-dark);
 }
+
+/* Animated previews on the Beyond Research page */
+.media-hero {
+    display: block;
+    max-width: 420px;
+}
+
+.media-hero img {
+    height: auto;
+}
+
+.media-tile {
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    background: #000;
+}
+
+.btn-play,
+.btn-play:hover {
+    background: var(--accent);
+    color: #fff;
+}
+
+.btn-play:hover {
+    background: var(--accent-dark);
+}
+
+.btn-play + .btn-link {
+    color: var(--accent);
+}

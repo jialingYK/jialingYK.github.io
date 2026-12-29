@@ -1,7 +1,7 @@
 ---
 title: "Side Project: A Music-Inspired World in Unity"
 show: true
-order: 2
+order: 3
 # Images shown inside the "Show the scene" toggle. Use a new filename when replacing an image.
 screenshots:
 - src: /images/unity/seaside-festival.jpg
