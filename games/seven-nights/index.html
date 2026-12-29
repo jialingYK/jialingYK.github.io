@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Seven Nights</title>
+<meta name="description" content="A two-player horror game set in a lift. Play it in your browser.">
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; --ink: #e7e5d8; --dim: #97a39e; --line: #2b3436; --amber: #f6bb69; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #06090a; color: var(--ink); font: 15px/1.5 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Noto Sans SC", sans-serif; }
+  body { display: flex; flex-direction: column; min-height: 100dvh; }
+  header, footer { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 10px max(16px, env(safe-area-inset-left)); }
+  header { justify-content: space-between; }
+  a, button { color: var(--dim); background: none; border: 0; padding: 6px 2px; font: inherit; text-decoration: none; cursor: pointer; }
+  a:hover, button:hover { color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  nav { display: flex; gap: 18px; }
+  main { flex: 1; min-height: 0; display: grid; place-items: center; padding: 0 8px; }
+  #stage { position: relative; line-height: 0; }
+  canvas { display: block; touch-action: none; user-select: none; -webkit-user-select: none; }
+  canvas:focus { outline: none; }
+  canvas.hot { cursor: pointer; }
+  #grain { position: absolute; inset: 0; pointer-events: none; opacity: .5; background: repeating-linear-gradient(#0000 0 3px, #0002 3px 4px); }
+  #status { position: absolute; inset: 0; display: grid; place-items: center; line-height: 1.6; text-align: center; padding: 24px; color: var(--dim); }
+  #status:empty { display: none; }
+  footer { color: var(--dim); font-size: 13px; justify-content: center; text-align: center; }
+  :fullscreen header, :fullscreen footer { display: none; }
+  @media (max-height: 480px) { footer { display: none; } header { padding-block: 0; } }
+</style>
+</head>
+<body>
+<header>
+  <a id="back" href="/hobbies.html"></a>
+  <nav><button id="lang" type="button"></button><button id="full" type="button"></button></nav>
+</header>
+<main><div id="stage"><canvas id="screen" width="960" height="640" tabindex="0"></canvas><div id="grain"></div><div id="status" role="status"></div></div></main>
+<footer><span id="help"></span></footer>
+<script src="player.js"></script>
+</body>
+</html>

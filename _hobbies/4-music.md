@@ -1,7 +1,7 @@
 ---
 title: Music
 show: true
-order: 1
+order: 4
 # The part after "list=" in your YouTube Music playlist link
 youtube_playlist: PLM-yRgAj6IVw
 ---
